@@ -25,7 +25,7 @@ export default function PageHero({ image, title, subtitle, preserveAspectRatio =
       <div className="absolute inset-0 bg-black/45" />
       <div className="relative z-10 h-full flex flex-col items-center justify-center text-center px-6">
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
-          <h1 className="font-serif text-white text-4xl md:text-6xl tracking-wide">{title}</h1>
+          <h1 className="font-sans text-white text-4xl md:text-6xl tracking-wide">{title}</h1>
           {subtitle && (
             <p className="mt-4 text-white/85 font-serif italic text-base md:text-lg max-w-2xl mx-auto">{subtitle}</p>
           )}

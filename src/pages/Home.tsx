@@ -41,7 +41,7 @@ export default function Home() {
       <div className="h-8 md:h-14" />
 
       {/* Introduction */}
-      <AnimatedSection className="container-luxe py-20 md:py-28">
+      <AnimatedSection className="container-luxe py-20 md:py-28 font-iosevka">
         <SectionHeading
           eyebrow={t('home.introEyebrow')}
           title={t('home.introTitle')}
@@ -86,7 +86,7 @@ export default function Home() {
               <div className="w-14 h-14 rounded-full bg-gold-50 flex items-center justify-center mx-auto mb-5">
                 <h.icon className="text-gold-500" size={26} />
               </div>
-              <h3 className="font-serif text-lg mb-2">{t(`home.${h.key}`)}</h3>
+              <h3 className="font-sans text-lg mb-2">{t(`home.${h.key}`)}</h3>
               <p className="text-sm text-gray-600">{t(`home.${h.key}Text`)}</p>
             </div>
           ))}

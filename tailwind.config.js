@@ -22,6 +22,7 @@ export default {
       fontFamily: {
         serif: ['"Playfair Display"', 'Georgia', 'serif'],
         sans: ['"Inter"', '-apple-system', 'sans-serif'],
+        iosevka: ['"Iosevka Charon"', 'monospace'],
       },
       letterSpacing: {
         widest2: '0.3em',
