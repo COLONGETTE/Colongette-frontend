@@ -67,7 +67,7 @@ export default function Home() {
                   </div>
                   <div className="p-6">
                     <s.icon className="text-gold-500 mb-3" size={24} />
-                    <h3 className="font-serif text-lg text-charcoal mb-2">{t(`home.${s.key}Title`)}</h3>
+                    <h3 className="font-sans text-lg text-charcoal mb-2">{t(`home.${s.key}Title`)}</h3>
                     <p className="text-sm text-gray-600 leading-relaxed">{t(`home.${s.key}Text`)}</p>
                   </div>
                 </Link>
