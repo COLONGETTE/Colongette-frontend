@@ -21,9 +21,9 @@ const highlights = [
 ]
 
 const sisterHotels = [
-  { key: 'sister1', image: '/images/3.jpg' },
-  { key: 'sister2', image: '/images/marina.png' },
-  { key: 'sister3', image: '/images/images.jpg' },
+  { key: 'sister1', image: '/images/3.jpg', url: 'https://www.hotel-royal-palace.com' },
+  { key: 'sister2', image: '/images/marina.png', url: 'https://www.hotelmarinabeach.com' },
+  { key: 'sister3', image: '/images/images.jpg', url: 'https://www.hotel-vezobeach.com' },
 ]
 
 export default function Home() {
@@ -126,7 +126,7 @@ export default function Home() {
           <SectionHeading eyebrow={t('home.sisterEyebrow')} title={t('home.sisterTitle')} text={t('home.sisterText')} />
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-14">
             {sisterHotels.map((h) => (
-              <div key={h.key} className="bg-white rounded-md overflow-hidden shadow-card">
+              <a key={h.key} href={h.url} target="_blank" rel="noopener noreferrer" className="block bg-white rounded-md overflow-hidden shadow-card">
                 <div className="aspect-[4/3] overflow-hidden">
                   <img src={h.image} alt={t(`home.${h.key}Name`)} className="w-full h-full object-cover" loading="lazy" />
                 </div>
@@ -135,7 +135,7 @@ export default function Home() {
                   <div className="text-gold-600 text-xs uppercase tracking-widest2 mb-3">{t(`home.${h.key}Location`)}</div>
                   <p className="text-sm text-gray-600">{t(`home.${h.key}Text`)}</p>
                 </div>
-              </div>
+              </a>
             ))}
           </div>
         </div>
