@@ -8,12 +8,6 @@ import { equipmentKeys } from '@/data/events'
 import type { EventFormData, EventRoom } from '@/types'
 import { validateEmail, validatePhone } from '@/utils/helpers'
 import { api, resolveImageUrl } from '@/utils/api'
-import equipment1Image from '../../public/images/Equipement/hh.jpeg'
-import equipment2Image from '../../public/images/Equipement/WhatsApp Image 2.jpeg'
-import equipment3Image from '../../public/images/Equipement/oo.jpeg'
-import equipment4Image from '../../public/images/Equipement/yt.jpeg'
-import equipment5Image from '../../public/images/Equipement/WhatsApp Image 2026-12-04.jpeg'
-import equipment6Image from '../../public/images/Equipement/yes.jpeg'
 
 export default function Events() {
   const { t, i18n } = useTranslation()
@@ -102,12 +96,12 @@ export default function Events() {
     'w-full rounded-md border border-gray-300 focus:border-gold-500 focus:ring-1 focus:ring-gold-500/30 px-4 py-3 text-sm outline-none transition-colors bg-white'
 
   const equipmentCards = [
-    { key: 'equipment1', image: equipment1Image, icon: Monitor },
-    { key: 'equipment2', image: equipment2Image, icon: Volume2 },
-    { key: 'equipment3', image: equipment3Image, icon: Wifi },
-    { key: 'equipment4', image: equipment4Image, icon: Snowflake },
-    { key: 'equipment5', image: equipment5Image, icon: UtensilsCrossed },
-    { key: 'equipment6', image: equipment6Image, icon: Lightbulb },
+    { key: 'equipment1', image: '/images/Equipement/hh.jpeg', icon: Monitor },
+    { key: 'equipment2', image: '/images/Equipement/WhatsApp Image 2.jpeg', icon: Volume2 },
+    { key: 'equipment3', image: '/images/Equipement/oo.jpeg', icon: Wifi },
+    { key: 'equipment4', image: '/images/Equipement/yt.jpeg', icon: Snowflake },
+    { key: 'equipment5', image: '/images/Equipement/WhatsApp Image 2026-12-04.jpeg', icon: UtensilsCrossed },
+    { key: 'equipment6', image: '/images/Equipement/yes.jpeg', icon: Lightbulb },
   ]
 
   return (
