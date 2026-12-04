@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next'
-import { Users, CheckCircle2, AlertCircle } from 'lucide-react'
+import { Users, CheckCircle2, AlertCircle, Monitor, Volume2, Wifi, Snowflake, UtensilsCrossed, Lightbulb } from 'lucide-react'
 import { useState, useEffect } from 'react'
 import PageHero from '@/components/PageHero'
 import AnimatedSection from '@/components/AnimatedSection'
@@ -8,13 +8,17 @@ import { equipmentKeys } from '@/data/events'
 import type { EventFormData, EventRoom } from '@/types'
 import { validateEmail, validatePhone } from '@/utils/helpers'
 import { api, resolveImageUrl } from '@/utils/api'
+import equipment1Image from '../../public/images/equipement/hh.jpeg'
+import equipment2Image from '../../public/images/equipement/WhatsApp Image 2.jpeg'
+import equipment3Image from '../../public/images/equipement/oo.jpeg'
+import equipment4Image from '../../public/images/equipement/yt.jpeg'
+import equipment5Image from '../../public/images/equipement/WhatsApp Image 2026-12-04.jpeg'
+import equipment6Image from '../../public/images/equipement/WhatsApp Image 2026-12-04.jpeg'
 
 export default function Events() {
   const { t, i18n } = useTranslation()
   const [status, setStatus] = useState<'idle' | 'sending' | 'success'>('idle')
   const [eventRooms, setEventRooms] = useState<EventRoom[]>([])
-  const [loading, setLoading] = useState(true)
-  const [error, setError] = useState<string | null>(null)
   const [submitError, setSubmitError] = useState<string | null>(null)
   const [form, setForm] = useState<EventFormData>({
     name: '',
@@ -30,39 +34,12 @@ export default function Events() {
   useEffect(() => {
     async function fetchEventRooms() {
       const response = await api.getEvents()
-      if (response.error) {
-        setError(response.error)
-      } else if (response.data) {
+      if (response.data) {
         setEventRooms(response.data)
       }
-      setLoading(false)
     }
     fetchEventRooms()
   }, [])
-
-  if (loading) {
-    return (
-      <div className="flex items-center justify-center min-h-screen">
-        <div className="text-center">
-          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-gold-600 mx-auto mb-4"></div>
-          <p className="text-gray-600">Loading event rooms...</p>
-        </div>
-      </div>
-    )
-  }
-
-  if (error) {
-    return (
-      <div className="flex items-center justify-center min-h-screen">
-        <div className="text-center">
-          <p className="text-red-600 mb-4">Failed to load event rooms: {error}</p>
-          <button onClick={() => window.location.reload()} className="btn-gold">
-            Retry
-          </button>
-        </div>
-      </div>
-    )
-  }
 
   function update<K extends keyof EventFormData>(key: K, value: string) {
     setForm((p) => ({ ...p, [key]: value }))
@@ -124,6 +101,15 @@ export default function Events() {
   const inputClass =
     'w-full border border-gray-300 focus:border-gold-500 focus:ring-1 focus:ring-gold-500/30 px-4 py-3 text-sm outline-none transition-colors bg-white'
 
+  const equipmentCards = [
+    { key: 'equipment1', image: equipment1Image, icon: Monitor },
+    { key: 'equipment2', image: equipment2Image, icon: Volume2 },
+    { key: 'equipment3', image: equipment3Image, icon: Wifi },
+    { key: 'equipment4', image: equipment4Image, icon: Snowflake },
+    { key: 'equipment5', image: equipment5Image, icon: UtensilsCrossed },
+    { key: 'equipment6', image: equipment6Image, icon: Lightbulb },
+  ]
+
   return (
     <>
       <PageHero image="/images/Photo-Evenements-1200.jpg" title={t('events.heroTitle')} subtitle={t('events.heroSubtitle')} />
@@ -163,12 +149,27 @@ export default function Events() {
       {/* Equipment */}
       <AnimatedSection className="container-luxe py-20 md:py-24">
         <SectionHeading title={t('events.equipmentTitle')} />
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-14 max-w-4xl mx-auto">
-          {equipmentKeys.map((key) => (
-            <div key={key} className="flex items-center gap-3 bg-white border border-gray-100 rounded-md p-4 shadow-sm">
-              <CheckCircle2 size={18} className="text-gold-500 shrink-0" />
-              <span className="text-sm text-charcoal">{t(`events.${key}`)}</span>
-            </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6 mt-14">
+          {equipmentCards.map(({ key, image, icon: Icon }, index) => (
+            <AnimatedSection
+              key={key}
+              delay={index * 0.08}
+              className="group relative aspect-[4/3] overflow-hidden rounded-md bg-charcoal shadow-card"
+            >
+              <img
+                src={image}
+                alt={t(`events.${key}`)}
+                className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                loading="lazy"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent" />
+              <div className="absolute left-5 top-5 z-10 flex h-12 w-12 items-center justify-center rounded-full border-2 border-white/80 bg-gold-500 text-white shadow-lg">
+                <Icon size={21} strokeWidth={2.2} />
+              </div>
+              <h3 className="absolute bottom-0 left-0 z-10 max-w-[85%] px-6 pb-6 text-xl leading-tight text-white font-semibold">
+                {t(`events.${key}`)}
+              </h3>
+            </AnimatedSection>
           ))}
         </div>
       </AnimatedSection>
