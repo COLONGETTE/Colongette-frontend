@@ -8,12 +8,12 @@ import { equipmentKeys } from '@/data/events'
 import type { EventFormData, EventRoom } from '@/types'
 import { validateEmail, validatePhone } from '@/utils/helpers'
 import { api, resolveImageUrl } from '@/utils/api'
-import equipment1Image from '../../public/images/equipement/hh.jpeg'
-import equipment2Image from '../../public/images/equipement/WhatsApp Image 2.jpeg'
-import equipment3Image from '../../public/images/equipement/oo.jpeg'
-import equipment4Image from '../../public/images/equipement/yt.jpeg'
-import equipment5Image from '../../public/images/equipement/WhatsApp Image 2026-12-04.jpeg'
-import equipment6Image from '../../public/images/equipement/yes.jpeg'
+import equipment1Image from '../../public/images/Equipement/hh.jpeg'
+import equipment2Image from '../../public/images/Equipement/WhatsApp Image 2.jpeg'
+import equipment3Image from '../../public/images/Equipement/oo.jpeg'
+import equipment4Image from '../../public/images/Equipement/yt.jpeg'
+import equipment5Image from '../../public/images/Equipement/WhatsApp Image 2026-12-04.jpeg'
+import equipment6Image from '../../public/images/Equipement/yes.jpeg'
 
 export default function Events() {
   const { t, i18n } = useTranslation()
