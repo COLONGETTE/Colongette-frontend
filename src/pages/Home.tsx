@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router-dom'
-import { BedDouble, UtensilsCrossed, Waves, PartyPopper, Sparkles, Leaf, HeartHandshake } from 'lucide-react'
+import { BedDouble, UtensilsCrossed, Waves, PartyPopper } from 'lucide-react'
 import Hero from '@/components/Hero'
 import AnimatedSection from '@/components/AnimatedSection'
 import SectionHeading from '@/components/SectionHeading'
@@ -12,12 +12,6 @@ const services = [
   { key: 'service2', icon: UtensilsCrossed, image: '/images/Photo-Bar-et-Restaurants-1200.jpg', link: '/restaurant' },
   { key: 'service3', icon: Waves, image: '/images/Photo-Gallerie-2-1200.jpg', link: '/piscine-bien-etre' },
   { key: 'service4', icon: PartyPopper, image: '/images/Photo-Evenements-1200.jpg', link: '/reunions-evenements' },
-]
-
-const highlights = [
-  { key: 'highlight1', icon: Sparkles },
-  { key: 'highlight2', icon: Leaf },
-  { key: 'highlight3', icon: HeartHandshake },
 ]
 
 const sisterHotels = [
@@ -76,22 +70,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      {/* Highlights */}
-      <AnimatedSection className="container-luxe py-20 md:py-28">
-        <SectionHeading eyebrow={t('home.highlightsEyebrow')} title={t('home.highlightsTitle')} />
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-10 mt-14">
-          {highlights.map((h) => (
-            <div key={h.key} className="text-center">
-              <div className="w-14 h-14 rounded-full bg-gold-50 flex items-center justify-center mx-auto mb-5">
-                <h.icon className="text-gold-500" size={26} />
-              </div>
-              <h3 className="font-sans text-lg mb-2">{t(`home.${h.key}`)}</h3>
-              <p className="text-sm text-gray-600">{t(`home.${h.key}Text`)}</p>
-            </div>
-          ))}
-        </div>
-      </AnimatedSection>
 
       {/* Special offers */}
       <section className="relative py-20 md:py-28 bg-charcoal">
