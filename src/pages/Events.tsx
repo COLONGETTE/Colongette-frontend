@@ -99,7 +99,7 @@ export default function Events() {
   }
 
   const inputClass =
-    'w-full border border-gray-300 focus:border-gold-500 focus:ring-1 focus:ring-gold-500/30 px-4 py-3 text-sm outline-none transition-colors bg-white'
+    'w-full rounded-md border border-gray-300 focus:border-gold-500 focus:ring-1 focus:ring-gold-500/30 px-4 py-3 text-sm outline-none transition-colors bg-white'
 
   const equipmentCards = [
     { key: 'equipment1', image: equipment1Image, icon: Monitor },
@@ -149,12 +149,12 @@ export default function Events() {
       {/* Equipment */}
       <AnimatedSection className="container-luxe py-20 md:py-24">
         <SectionHeading title={t('events.equipmentTitle')} />
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6 mt-14">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6 mt-14 max-w-5xl mx-auto">
           {equipmentCards.map(({ key, image, icon: Icon }, index) => (
             <AnimatedSection
               key={key}
               delay={index * 0.08}
-              className="group relative aspect-[4/3] overflow-hidden rounded-md bg-charcoal shadow-card"
+              className="group relative aspect-[16/9] overflow-hidden rounded-md bg-charcoal shadow-card"
             >
               <img
                 src={image}
@@ -184,7 +184,7 @@ export default function Events() {
               {t('contact.successMessage')}
             </div>
           ) : (
-            <form onSubmit={handleSubmit} noValidate className="mt-10 space-y-5">
+            <form onSubmit={handleSubmit} noValidate className="mt-10 space-y-5 rounded-lg bg-white/5 p-6 md:p-8 border border-white/10">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 <input
                   required
@@ -251,7 +251,7 @@ export default function Events() {
                 </div>
               )}
 
-              <button type="submit" disabled={status === 'sending'} className="btn-gold disabled:opacity-60">
+              <button type="submit" disabled={status === 'sending'} className="btn-gold rounded-md disabled:opacity-60">
                 {status === 'sending' ? t('common.sending') : t('common.send')}
               </button>
             </form>
