@@ -13,7 +13,7 @@ import equipment2Image from '../../public/images/equipement/WhatsApp Image 2.jpe
 import equipment3Image from '../../public/images/equipement/oo.jpeg'
 import equipment4Image from '../../public/images/equipement/yt.jpeg'
 import equipment5Image from '../../public/images/equipement/WhatsApp Image 2026-12-04.jpeg'
-import equipment6Image from '../../public/images/equipement/WhatsApp Image 2026-12-04.jpeg'
+import equipment6Image from '../../public/images/equipement/yes.jpeg'
 
 export default function Events() {
   const { t, i18n } = useTranslation()
