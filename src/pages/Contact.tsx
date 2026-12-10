@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next'
-import { MapPin, Phone, Mail, Facebook, Instagram } from 'lucide-react'
+import { MapPin, Phone, Mail, Facebook } from 'lucide-react'
 import PageHero from '@/components/PageHero'
 import AnimatedSection from '@/components/AnimatedSection'
 import SectionHeading from '@/components/SectionHeading'
@@ -74,22 +74,13 @@ export default function Contact() {
             <h3 className="font-serif text-xl mb-4">{t('contact.socialTitle')}</h3>
             <div className="flex items-center gap-4">
               <a
-                href="https://www.facebook.com/hotelroyalpalaceantsirabe"
+                href="https://www.facebook.com/p/H%C3%B4tel-La-Colongette-Antsirabe-61584117556406/"
                 target="_blank"
                 rel="noreferrer"
                 className="w-10 h-10 rounded-full bg-cream flex items-center justify-center text-gold-600 hover:bg-gold-500 hover:text-white transition-colors"
-                aria-label="Facebook"
+                aria-label="Facebook La Colongette"
               >
                 <Facebook size={18} />
-              </a>
-              <a
-                href="https://www.instagram.com/hotelroyalpalace_antsirabe/"
-                target="_blank"
-                rel="noreferrer"
-                className="w-10 h-10 rounded-full bg-cream flex items-center justify-center text-gold-600 hover:bg-gold-500 hover:text-white transition-colors"
-                aria-label="Instagram"
-              >
-                <Instagram size={18} />
               </a>
             </div>
           </div>
