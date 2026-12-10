@@ -76,7 +76,7 @@ const en = {
     sisterText: 'Be seduced by our other establishments, all marked by the same quality of service and unique charm.',
     sister1Name: 'Royal Palace',
     sister1Location: 'Antsirabe',
-    sister1Text: 'A unique place, steeped in history and authenticity.',
+    sister1Text: 'An elegant address in the heart of Antsirabe.',
     sister2Name: 'Hôtel Marina Beach',
     sister2Location: 'Toamasina',
     sister2Text: '2km from the airport, beachfront, with breathtaking sea views.',
