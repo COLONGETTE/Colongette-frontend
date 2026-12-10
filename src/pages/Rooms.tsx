@@ -119,7 +119,7 @@ export default function Rooms() {
 
       {/* Intro */}
       <AnimatedSection className="container-luxe py-20 md:py-24">
-        <SectionHeading eyebrow={t('common.ourStory')} title={t('rooms.introTitle')} text={t('rooms.introText')} />
+        <SectionHeading eyebrow={t('rooms.eyebrow')} title={t('rooms.introTitle')} text={t('rooms.introText')} />
       </AnimatedSection>
 
       {/* Amenities */}

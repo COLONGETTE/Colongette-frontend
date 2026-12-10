@@ -84,10 +84,10 @@ export const menuSections: MenuSection[] = [
     items: [
       {
         id: 'd1',
-        name: 'Assiette de fruits tropicaux',
-        nameEn: 'Tropical fruit plate',
-        description: "Fruits frais du jardin de l'hôtel",
-        descriptionEn: "Fresh fruits from the hotel's garden",
+        name: 'Assiette de fruits de saison',
+        nameEn: 'Seasonal fruit platter',
+        description: 'Sélection de fruits frais de saison',
+        descriptionEn: 'Selection of fresh seasonal fruits',
         price: 9000,
       },
       {
