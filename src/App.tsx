@@ -11,6 +11,7 @@ import Spa from '@/pages/Spa'
 import Events from '@/pages/Events'
 import Discover from '@/pages/Discover'
 import Contact from '@/pages/Contact'
+import PageSeo from '@/components/PageSeo'
 
 /**
  * Le back-office est chargé à la demande.
@@ -70,6 +71,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col">
+      <PageSeo pathname={pathname} />
       <ScrollToTop />
       <OfflineNotice />
       {!adminArea && <Header />}
