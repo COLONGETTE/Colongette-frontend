@@ -112,6 +112,9 @@ const fr = {
     size: 'Superficie',
     view: 'Vue',
     bedType: 'Literie',
+    loading: 'Chargement des chambres…',
+    loadError: 'Impossible de charger les chambres',
+    retry: 'Réessayer',
   },
   roomsData: {
     classic: {

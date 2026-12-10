@@ -112,6 +112,9 @@ const en = {
     size: 'Size',
     view: 'View',
     bedType: 'Bed Type',
+    loading: 'Loading rooms…',
+    loadError: 'Unable to load rooms',
+    retry: 'Retry',
   },
   roomsData: {
     classic: {
