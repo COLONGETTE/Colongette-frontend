@@ -140,18 +140,24 @@ async function request<T>(
   options: RequestInit = {}
 ): Promise<ApiResponse<T>> {
   let response: Response
+  const controller = new AbortController()
+  const timeoutId = window.setTimeout(() => controller.abort(), 5000)
+
   try {
     response = await fetch(`${API_URL}${endpoint}`, {
       ...options,
+      signal: controller.signal,
       headers: {
         'Content-Type': 'application/json',
         ...options.headers,
       },
     })
   } catch (error) {
+    window.clearTimeout(timeoutId)
     return { error: 'Unable to reach the server. Check that the API is running and try again.' }
   }
 
+  window.clearTimeout(timeoutId)
   const data: ApiResponse<T> = await response.json().catch(() => ({}))
 
   if (!response.ok) {

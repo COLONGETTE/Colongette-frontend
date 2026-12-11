@@ -9,13 +9,14 @@ import RoomCard from '@/components/RoomCard'
 import ImageGallery from '@/components/ImageGallery'
 import { api } from '@/utils/api'
 import { useGalleryImages } from '@/hooks/useGallery'
+import fallbackRooms from '@/data/rooms'
 import type { Room } from '@/types'
 
 export default function Rooms() {
   const { t, i18n } = useTranslation()
   const [searchParams] = useSearchParams()
-  const [rooms, setRooms] = useState<Room[]>([])
-  const [loading, setLoading] = useState(true)
+  const [rooms, setRooms] = useState<Room[]>(fallbackRooms)
+  const [loading, setLoading] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const [availability, setAvailability] = useState<Record<string, { availableRooms: number; available: boolean }>>({})
   const roomImages = useGalleryImages('rooms')
@@ -93,7 +94,7 @@ export default function Rooms() {
       <div className="flex items-center justify-center min-h-screen">
         <div className="text-center">
           <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-gold-600 mx-auto mb-4"></div>
-          <p className="text-gray-600">Loading rooms...</p>
+          <p className="text-gray-600">{t('rooms.loading')}</p>
         </div>
       </div>
     )
@@ -103,9 +104,9 @@ export default function Rooms() {
     return (
       <div className="flex items-center justify-center min-h-screen">
         <div className="text-center">
-          <p className="text-red-600 mb-4">Failed to load rooms: {error}</p>
+          <p className="text-red-600 mb-4">{t('rooms.loadError')}: {error}</p>
           <button onClick={() => window.location.reload()} className="btn-gold">
-            Retry
+            {t('rooms.retry')}
           </button>
         </div>
       </div>
@@ -118,7 +119,7 @@ export default function Rooms() {
 
       {/* Intro */}
       <AnimatedSection className="container-luxe py-20 md:py-24">
-        <SectionHeading eyebrow={t('common.ourStory')} title={t('rooms.introTitle')} text={t('rooms.introText')} />
+        <SectionHeading eyebrow={t('rooms.eyebrow')} title={t('rooms.introTitle')} text={t('rooms.introText')} />
       </AnimatedSection>
 
       {/* Amenities */}

@@ -11,10 +11,10 @@ import type { GalleryImage } from '@/types'
 export const galleryImages: GalleryImage[] = [
   { id: 'hero-1', src: '/images/Photo-Gallerie-1-1200.jpg', alt: 'Façade de La Colongette', category: 'hero' },
 
-  { id: 'room-1', src: '/images/Photo-chambre.jpg', alt: 'Chambre supérieure avec lit confortable', category: 'rooms' },
-  { id: 'room-2', src: '/images/Photo-Bloc-1.jpg', alt: 'Chambre deluxe élégante', category: 'rooms' },
-  { id: 'room-3', src: '/images/Image-GYX72HV.jpg', alt: 'Suite royale avec décoration raffinée', category: 'rooms' },
-  { id: 'room-4', src: '/images/Photo-Gallerie-5-1200.jpg', alt: 'Chambre classique lumineuse', category: 'rooms' },
+  { id: 'room-1', src: '/images/Photo-chambre.jpg', alt: 'Chambre avec lit double et accès à une terrasse', category: 'rooms' },
+  { id: 'room-2', src: '/images/Photo-Bloc-1.jpg', alt: 'Chambre aux murs verts avec lit double', category: 'rooms' },
+  { id: 'room-3', src: '/images/Image-GYX72HV.jpg', alt: 'Chambre avec lit double, tête de lit en bois et grandes fenêtres', category: 'rooms' },
+  { id: 'room-4', src: '/images/Photo-Gallerie-5-1200.jpg', alt: 'Détail du lit double et couvre-lit vert dans une chambre', category: 'rooms' },
 
   { id: 'restaurant-1', src: '/images/restaurant/terrace-real.jpg', alt: 'Terrasse du restaurant La Colongette', category: 'restaurant' },
   { id: 'restaurant-2', src: '/images/restaurant/dish-real.jpg', alt: 'Plat raffiné du restaurant La Colongette', category: 'restaurant' },
@@ -33,7 +33,7 @@ export const galleryImages: GalleryImage[] = [
   { id: 'discover-1', src: '/images/discover/antsirabe-1.jpg', alt: "Rue d'Antsirabe avec architecture coloniale", category: 'discover' },
   { id: 'discover-2', src: '/images/discover/antsirabe-2.jpg', alt: 'Paysage des hauts-plateaux malgaches', category: 'discover' },
   { id: 'discover-3', src: '/images/discover/antsirabe-3.jpg', alt: "Vue d'Antsirabe", category: 'discover' },
-  { id: 'discover-4', src: '/images/discover/garden-1.jpg', alt: 'Jardin tropical luxuriant', category: 'discover' },
+  { id: 'discover-4', src: '/images/discover/garden-1.jpg', alt: 'Jardin arboré d’Antsirabe', category: 'discover' },
 
   { id: 'gallery-1', src: '/images/Photo-Gallerie-4-1200.jpg', alt: "Hall d'accueil élégant de La Colongette", category: 'gallery' },
 ]

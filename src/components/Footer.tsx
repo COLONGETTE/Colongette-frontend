@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { Facebook, Instagram } from 'lucide-react'
+import { Facebook } from 'lucide-react'
 import { useState } from 'react'
 import { api } from '@/utils/api'
 
@@ -32,11 +32,8 @@ export default function Footer() {
           <div className="font-serif text-xl text-white tracking-wider mb-4">La Colongette</div>
           <p className="text-sm leading-relaxed">{t('footer.aboutText')}</p>
           <div className="flex items-center gap-4 mt-5">
-            <a href="https://www.facebook.com/hotelroyalpalaceantsirabe" target="_blank" rel="noreferrer" aria-label="Facebook" className="hover:text-gold-500 transition-colors">
+            <a href="https://www.facebook.com/p/H%C3%B4tel-La-Colongette-Antsirabe-61584117556406/" target="_blank" rel="noreferrer" aria-label="Facebook La Colongette" className="hover:text-gold-500 transition-colors">
               <Facebook size={20} />
-            </a>
-            <a href="https://www.instagram.com/hotelroyalpalace_antsirabe/" target="_blank" rel="noreferrer" aria-label="Instagram" className="hover:text-gold-500 transition-colors">
-              <Instagram size={20} />
             </a>
           </div>
         </div>
@@ -91,7 +88,7 @@ export default function Footer() {
                 placeholder={t('footer.newsletterPlaceholder')}
                 className="bg-white/10 border border-white/20 text-sm px-4 py-2.5 w-full focus:outline-none focus:border-gold-500 placeholder:text-white/40"
               />
-              <button type="submit" disabled={subscribing} className="bg-gold-500 hover:bg-gold-600 px-4 text-white transition-colors disabled:opacity-60" aria-label="Subscribe">
+              <button type="submit" disabled={subscribing} className="bg-gold-500 hover:bg-gold-600 px-4 text-white transition-colors disabled:opacity-60" aria-label={t('footer.newsletterButton')}>
                 {subscribing ? '...' : '→'}
               </button>
             </form>

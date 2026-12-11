@@ -150,6 +150,7 @@ export default function BookingReservationForm() {
       <button type="submit" disabled={status === 'sending'} className="btn-gold w-full sm:w-auto disabled:opacity-60">
         {status === 'sending' ? t('common.sending') : t('booking.confirmButton')}
       </button>
+      <p className="text-xs text-gray-500">{t('booking.confirmationNote')}</p>
 
       {status === 'success' && (
         <div className="flex items-center gap-2 text-green-700 bg-green-50 border border-green-200 px-4 py-3 rounded text-sm">

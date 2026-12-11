@@ -2,9 +2,19 @@ import { useTranslation } from 'react-i18next'
 import PageHero from '@/components/PageHero'
 import AnimatedSection from '@/components/AnimatedSection'
 import SectionHeading from '@/components/SectionHeading'
+import ImageGallery from '@/components/ImageGallery'
+import { Bus, CarTaxiFront, Droplets, Hammer, MapPin, Sparkles, Waves } from 'lucide-react'
+import { activities, attractionKeys } from '@/data/discover'
+import { getImagesByCategory } from '@/data/gallery'
+import { resolveImageUrl } from '@/utils/api'
+
+const activityIcons = { CarTaxiFront, Waves, Hammer, Droplets }
 
 export default function Discover() {
   const { t } = useTranslation()
+  const title = (activity: (typeof activities)[number]) => t(`discover.${activity.titleKey}`)
+  const text = (activity: (typeof activities)[number]) => t(`discover.${activity.textKey}`)
+  const discoverImages = getImagesByCategory('discover')
 
   return (
     <>
@@ -19,14 +29,13 @@ export default function Discover() {
         <SectionHeading title={t('discover.introTitle')} text={t('discover.introText')} />
       </AnimatedSection>
 
-      {/*
       {activities.length > 0 && (
         <section className="bg-cream py-20 md:py-24">
           <div className="container-luxe">
             <SectionHeading title={t('discover.activitiesTitle')} />
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-14">
-              {activities.map((activity, idx) => {
-                const Icon = icons[activity.icon || ''] ?? Sparkles
+                {activities.map((activity, idx) => {
+                const Icon = activityIcons[activity.icon as keyof typeof activityIcons] ?? Sparkles
                 return (
                   <AnimatedSection key={activity.id} delay={idx * 0.1}
                     className="bg-white rounded-md overflow-hidden shadow-card flex flex-col sm:flex-row">
@@ -55,10 +64,10 @@ export default function Discover() {
             <MapPin className="text-gold-500" size={24} aria-hidden="true" /> {t('discover.attractionsTitle')}
           </h3>
           <ul className="space-y-3">
-            {attractions.map((attraction) => (
-              <li key={attraction.id} className="flex items-center gap-3 text-gray-700">
+            {attractionKeys.map((key) => (
+              <li key={key} className="flex items-center gap-3 text-gray-700">
                 <span className="w-1.5 h-1.5 rounded-full bg-gold-500 shrink-0" aria-hidden="true" />
-                {title(attraction)}
+                {t(`discover.${key}`)}
               </li>
             ))}
           </ul>
@@ -79,7 +88,6 @@ export default function Discover() {
           </div>
         </div>
       </section>
-      */}
     </>
   )
 }
