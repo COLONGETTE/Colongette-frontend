@@ -76,6 +76,16 @@ const seoByPath: Record<string, Record<'fr' | 'en', SeoCopy>> = {
       description: 'Contact La Colongette in Antsirabe, find directions and prepare your reservation with ease.',
     },
   },
+  '/confidentialite': {
+    fr: {
+      title: 'Politique de confidentialité | La Colongette',
+      description: 'Consultez la politique de confidentialité et les informations sur le traitement de vos données personnelles par La Colongette.',
+    },
+    en: {
+      title: 'Privacy Policy | La Colongette',
+      description: 'Read La Colongette’s privacy policy and learn how your personal data is processed.',
+    },
+  },
 }
 
 function setMeta(attribute: 'name' | 'property', value: string, content: string) {

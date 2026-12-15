@@ -48,6 +48,7 @@ export default function Footer() {
             <li><Link to="/reunions-evenements" className="hover:text-gold-500 transition-colors">{t('nav.events')}</Link></li>
             <li><Link to="/decouvrir-antsirabe" className="hover:text-gold-500 transition-colors">{t('nav.discover')}</Link></li>
             <li><Link to="/contact" className="hover:text-gold-500 transition-colors">{t('nav.contact')}</Link></li>
+            <li><Link to="/confidentialite" className="hover:text-gold-500 transition-colors">{t('footer.privacy')}</Link></li>
           </ul>
         </div>
 
@@ -99,7 +100,7 @@ export default function Footer() {
       <div className="border-t border-white/10 py-6">
         <div className="container-luxe flex flex-col sm:flex-row justify-between items-center gap-2 text-xs text-white/50">
           <span>© {new Date().getFullYear()} La Colongette Antsirabe. {t('footer.rights')}</span>
-          <span>Madagascar</span>
+          <Link to="/confidentialite" className="hover:text-gold-400 transition-colors">{t('footer.privacy')}</Link>
         </div>
       </div>
     </footer>
