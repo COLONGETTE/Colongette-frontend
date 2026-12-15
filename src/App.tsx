@@ -11,6 +11,7 @@ import Spa from '@/pages/Spa'
 import Events from '@/pages/Events'
 import Discover from '@/pages/Discover'
 import Contact from '@/pages/Contact'
+import Privacy from '@/pages/Privacy'
 import PageSeo from '@/components/PageSeo'
 
 /**
@@ -96,6 +97,7 @@ export default function App() {
             <Route path="/reunions-evenements" element={<Events />} />
             <Route path="/decouvrir-antsirabe" element={<Discover />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="/confidentialite" element={<Privacy />} />
           </Routes>
         </main>
       )}
