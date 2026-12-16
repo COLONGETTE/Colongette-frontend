@@ -17,7 +17,7 @@ const policy: Record<'fr' | 'en', { title: string; subtitle: string; updated: st
       {
         title: '1. Responsable du traitement',
         paragraphs: [
-          'Le responsable du traitement est l’établissement La Colongette, situé Lot 512 C 61 Tsarasaotra, Route d’Ambositra, Antsirabe 110, Madagascar. Pour toute question relative à vos données, écrivez à reception@lacolongette.mg ou contact@hotel-la-colongette.com.',
+          'Le responsable du traitement est l’établissement La Colongette, situé au 0514K 65 Tomboarivo. Pour toute question relative à vos données, écrivez à reception@lacolongette.mg ou contact@hotel-la-colongette.com.',
           'L’identité juridique complète de l’entité exploitante peut être communiquée sur demande à ces coordonnées.',
         ],
       },
@@ -92,7 +92,7 @@ const policy: Record<'fr' | 'en', { title: string; subtitle: string; updated: st
       {
         title: '1. Data controller',
         paragraphs: [
-          'The data controller is La Colongette, located at Lot 512 C 61 Tsarasaotra, Route d’Ambositra, Antsirabe 110, Madagascar. For privacy enquiries, email reception@lacolongette.mg or contact@hotel-la-colongette.com.',
+          'The data controller is La Colongette, located at 0514K 65 Tomboarivo. For privacy enquiries, email reception@lacolongette.mg or contact@hotel-la-colongette.com.',
           'The full legal identity of the operating entity can be requested using these contact details.',
         ],
       },
