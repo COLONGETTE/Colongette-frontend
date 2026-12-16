@@ -58,7 +58,14 @@ export default function Footer() {
           <address className="text-sm not-italic space-y-3">
             <p className="flex items-start gap-3">
               <MapPin size={17} className="mt-0.5 shrink-0 text-gold-500" />
-              <span>{t('footer.address')}</span>
+              <a
+                href="https://www.google.com/maps/place/La+Colongette/@-19.871282,47.0407483,797m/data=!3m1!1e3!4m9!3m8!1s0x21e50f0003dcacdf:0x4a829903e68eec3c!5m2!4m1!1i2!8m2!3d-19.871282!4d47.0433286!16s%2Fg%2F11z4s5d709?entry=ttu&g_ep=EgoyMDI2MTIxMy4wIKXMDSoASAFQAw%3D%3D"
+                target="_blank"
+                rel="noreferrer"
+                className="transition-colors hover:text-gold-500 focus-visible:text-gold-500"
+              >
+                {t('footer.address')}
+              </a>
             </p>
             <p className="flex items-start gap-3">
               <Phone size={17} className="mt-0.5 shrink-0 text-gold-500" />
