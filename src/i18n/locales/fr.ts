@@ -67,8 +67,6 @@ const fr = {
     offer1Text: 'Chambre supérieure, bouteille de vin et petit-déjeuner inclus.',
     offer2Title: 'Escapade Bien-être',
     offer2Text: 'Accès spa, massage relaxant et déjeuner au restaurant.',
-    offer3Title: 'Séjour Prolongé',
-    offer3Text: '4 nuits ou plus : -15% sur le tarif de la chambre.',
     galleryEyebrow: 'Galerie photo',
     galleryTitle: "L'univers de La Colongette",
     sisterEyebrow: 'Nos autres établissements',
