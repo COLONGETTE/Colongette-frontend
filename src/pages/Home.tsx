@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router-dom'
-import { BedDouble, UtensilsCrossed, Waves, PartyPopper, Heart, Sparkles, ArrowRight } from 'lucide-react'
+import { BedDouble, UtensilsCrossed, Waves, PartyPopper, ArrowRight } from 'lucide-react'
 import Hero from '@/components/Hero'
 import AnimatedSection from '@/components/AnimatedSection'
 import SectionHeading from '@/components/SectionHeading'
@@ -24,12 +24,10 @@ const specialOffers = [
   {
     key: 'offer1',
     image: '/images/Photo-chambre.jpg',
-    icon: Heart,
   },
   {
     key: 'offer2',
     image: '/images/spa/spa-1.jpg',
-    icon: Sparkles,
   },
 ]
 
@@ -104,9 +102,6 @@ export default function Home() {
                       loading="lazy"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-charcoal/10 to-transparent" />
-                    <div className="absolute bottom-4 left-4 flex h-11 w-11 items-center justify-center rounded-full border border-white/30 bg-charcoal/60 text-gold-400 backdrop-blur-sm">
-                      <offer.icon size={21} strokeWidth={1.5} />
-                    </div>
                     <span className="absolute right-4 top-4 text-gold-400 text-xs tracking-[0.3em]">
                       0{idx + 1}
                     </span>
