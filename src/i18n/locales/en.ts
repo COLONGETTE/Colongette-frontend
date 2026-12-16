@@ -67,8 +67,6 @@ const en = {
     offer1Text: 'Superior room, bottle of wine and breakfast included.',
     offer2Title: 'Wellness Escape',
     offer2Text: 'Spa access, relaxing massage and lunch at the restaurant.',
-    offer3Title: 'Extended Stay',
-    offer3Text: '4 nights or more: -15% on room rate.',
     galleryEyebrow: 'Photo Gallery',
     galleryTitle: 'The World of La Colongette',
     sisterEyebrow: 'Our Other Properties',

@@ -76,7 +76,7 @@ export default function Home() {
         <div className="container-luxe">
           <SectionHeading eyebrow={t('home.offersEyebrow')} title={t('home.offersTitle')} light />
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-14">
-            {['offer1', 'offer2', 'offer3'].map((key, idx) => (
+            {['offer1', 'offer2'].map((key, idx) => (
               <AnimatedSection key={key} delay={idx * 0.1} className="border border-white/15 hover:border-gold-500/60 transition-colors p-8 rounded-md">
                 <div className="text-gold-500 text-3xl font-serif mb-4">0{idx + 1}</div>
                 <h3 className="font-serif text-xl text-white mb-3">{t(`home.${key}Title`)}</h3>
