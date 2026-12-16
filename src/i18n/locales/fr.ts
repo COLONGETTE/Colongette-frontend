@@ -293,7 +293,7 @@ const fr = {
     newsletterButton: "S'inscrire",
     privacy: 'Confidentialité & données personnelles',
     rights: 'Tous droits réservés.',
-    address: "Lot 512 C 61 Tsarasaotra, Route d'Ambositra, Antsirabe 110, Madagascar",
+    address: "0514K 65 Tomboarivo",
   },
   booking: {
     title: 'Réservation',
