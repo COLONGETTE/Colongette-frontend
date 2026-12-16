@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router-dom'
-import { BedDouble, UtensilsCrossed, Waves, PartyPopper } from 'lucide-react'
+import { BedDouble, UtensilsCrossed, Waves, PartyPopper, Heart, Sparkles, ArrowRight } from 'lucide-react'
 import Hero from '@/components/Hero'
 import AnimatedSection from '@/components/AnimatedSection'
 import SectionHeading from '@/components/SectionHeading'
@@ -18,6 +18,19 @@ const sisterHotels = [
   { key: 'sister1', image: '/images/3.jpg', url: 'https://www.hotel-royal-palace.com' },
   { key: 'sister2', image: '/images/marina.png', url: 'https://www.hotelmarinabeach.com' },
   { key: 'sister3', image: '/images/images.jpg', url: 'https://www.hotel-vezobeach.com' },
+]
+
+const specialOffers = [
+  {
+    key: 'offer1',
+    image: '/images/Photo-chambre.jpg',
+    icon: Heart,
+  },
+  {
+    key: 'offer2',
+    image: '/images/spa/spa-1.jpg',
+    icon: Sparkles,
+  },
 ]
 
 export default function Home() {
@@ -72,18 +85,49 @@ export default function Home() {
       </section>
 
       {/* Special offers */}
-      <section className="relative py-20 md:py-28 bg-charcoal">
+      <section className="relative py-20 md:py-28 bg-charcoal overflow-hidden">
+        <div className="pointer-events-none absolute inset-0 opacity-[0.07]" aria-hidden="true">
+          <div className="absolute -left-24 -top-24 h-80 w-80 rounded-full border border-gold-300" />
+          <div className="absolute -bottom-40 right-0 h-[30rem] w-[30rem] rounded-full border border-gold-300" />
+        </div>
         <div className="container-luxe">
           <SectionHeading eyebrow={t('home.offersEyebrow')} title={t('home.offersTitle')} light />
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-14">
-            {['offer1', 'offer2'].map((key, idx) => (
-              <AnimatedSection key={key} delay={idx * 0.1} className="border border-white/15 hover:border-gold-500/60 transition-colors p-8 rounded-md">
-                <div className="text-gold-500 text-3xl font-serif mb-4">0{idx + 1}</div>
-                <h3 className="font-serif text-xl text-white mb-3">{t(`home.${key}Title`)}</h3>
-                <p className="text-white/70 text-sm leading-relaxed mb-6">{t(`home.${key}Text`)}</p>
-                <Link to="/contact#booking" className="text-gold-500 text-xs uppercase tracking-widest2 hover:text-gold-400">
-                  {t('common.discoverMore')} →
-                </Link>
+          <div className="mx-auto grid max-w-5xl grid-cols-1 gap-6 mt-14 md:grid-cols-2">
+            {specialOffers.map((offer, idx) => (
+              <AnimatedSection key={offer.key} delay={idx * 0.12}>
+                <article className="group flex h-full flex-col overflow-hidden rounded-md border border-white/15 bg-white/[0.04] transition-all duration-500 hover:-translate-y-1 hover:border-gold-500/60 hover:shadow-[0_24px_60px_rgba(0,0,0,0.24)]">
+                  <div className="relative aspect-[16/9] overflow-hidden">
+                    <img
+                      src={offer.image}
+                      alt={t(`home.${offer.key}Title`)}
+                      className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                      loading="lazy"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-charcoal/10 to-transparent" />
+                    <div className="absolute bottom-4 left-4 flex h-11 w-11 items-center justify-center rounded-full border border-white/30 bg-charcoal/60 text-gold-400 backdrop-blur-sm">
+                      <offer.icon size={21} strokeWidth={1.5} />
+                    </div>
+                    <span className="absolute right-4 top-4 text-gold-400 text-xs tracking-[0.3em]">
+                      0{idx + 1}
+                    </span>
+                  </div>
+                  <div className="flex flex-1 flex-col p-6 md:p-7">
+                    <span className="mb-3 h-px w-10 bg-gold-500" />
+                    <h3 className="font-serif text-xl md:text-2xl text-white mb-3">
+                      {t(`home.${offer.key}Title`)}
+                    </h3>
+                    <p className="flex-1 text-white/65 text-sm leading-6 mb-6">
+                      {t(`home.${offer.key}Text`)}
+                    </p>
+                    <Link
+                      to="/contact#booking"
+                      className="inline-flex items-center gap-3 text-gold-400 text-xs uppercase tracking-widest2 transition-colors hover:text-gold-300"
+                    >
+                      {t('common.discoverMore')}
+                      <ArrowRight size={16} className="transition-transform duration-300 group-hover:translate-x-1" />
+                    </Link>
+                  </div>
+                </article>
               </AnimatedSection>
             ))}
           </div>

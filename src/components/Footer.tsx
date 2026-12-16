@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { Facebook } from 'lucide-react'
+import { Facebook, MapPin, Phone, Mail } from 'lucide-react'
 import { useState } from 'react'
 import { api } from '@/utils/api'
 
@@ -56,20 +56,30 @@ export default function Footer() {
         <div>
           <div className="text-white uppercase tracking-widest2 text-xs mb-5 font-medium">{t('footer.contactTitle')}</div>
           <address className="text-sm not-italic space-y-3">
-            <p>{t('footer.address')}</p>
-            <p>
+            <p className="flex items-start gap-3">
+              <MapPin size={17} className="mt-0.5 shrink-0 text-gold-500" />
+              <span>{t('footer.address')}</span>
+            </p>
+            <p className="flex items-start gap-3">
+              <Phone size={17} className="mt-0.5 shrink-0 text-gold-500" />
               <a href="tel:+261385404040" className="hover:text-gold-500 transition-colors">
                 +261 38 54 040 40
               </a>
             </p>
-            <p>
-              <a href="mailto:reception@lacolongette.mg" className="hover:text-gold-500 transition-colors block">
-                reception@lacolongette.mg
-              </a>
-              <a href="mailto:contact@hotel-la-colongette.com" className="hover:text-gold-500 transition-colors block">
-                contact@hotel-la-colongette.com
-              </a>
-            </p>
+            <div className="space-y-2">
+              <p className="flex items-start gap-3">
+                <Mail size={17} className="mt-0.5 shrink-0 text-gold-500" />
+                <a href="mailto:reception@lacolongette.mg" className="hover:text-gold-500 transition-colors break-all">
+                  reception@lacolongette.mg
+                </a>
+              </p>
+              <p className="flex items-start gap-3">
+                <Mail size={17} className="mt-0.5 shrink-0 text-gold-500" />
+                <a href="mailto:contact@hotel-la-colongette.com" className="hover:text-gold-500 transition-colors break-all">
+                  contact@hotel-la-colongette.com
+                </a>
+              </p>
+            </div>
           </address>
         </div>
 
